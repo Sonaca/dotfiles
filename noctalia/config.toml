@@ -52,3 +52,4 @@ tint_intensity = 0.35
 transition = ["fade", "disc", "honeycomb"]
 transition_duration = 900
 edge_smoothness = 0.4
+

@@ -264,7 +264,8 @@ layout {
 // Noctalia sustituye a waybar, mako, hypridle y wofi (siguen instalados; solo no arrancan)
 spawn-at-startup "noctalia"
 // spawn-at-startup "waybar"
-spawn-at-startup "gnome-keyring-daemon" "--start" "--components=secrets"
+// gestionado ahora por pam_gnome_keyring en greetd (evita doble servicio de secretos)
+// spawn-at-startup "gnome-keyring-daemon" "--start" "--components=secrets"
 spawn-at-startup "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
 // spawn-at-startup "hypridle"
 // spawn-at-startup "mako"   // las notificaciones ahora las gestiona Noctalia

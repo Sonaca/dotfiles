@@ -18,7 +18,7 @@
 /niri/noctalia.kdl
 
 # Personal o descargado aparte
-/zsh/.zsh_history
+/zsh/.zsh_history*
 /zsh/.zcompdump*
 /zsh/powerlevel10k/
 *.bak*
